@@ -1,4 +1,4 @@
-# Welcome to the FitJourney wiki page!
+## Welcome to the FitJourney wiki page!
 
 ![image](https://github.com/JohnGalinato808/fitjourney/assets/143590719/c62820c0-389f-4c82-9131-2858c7e88c32)
 
