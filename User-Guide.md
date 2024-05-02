@@ -1,7 +1,66 @@
-User Guide
+## Step-By-Step Guide
 
-    Step-by-step guide of how to use your program
-        This should be easy for the reader to follow
-        Include some screen shots.
-    Security notes, caveats and disclaimers related to usage of your software
-    A release license or copyright to your work
+This page provides information regarding how to use the web application FitJourney.
+
+### Landing Page
+
+Following the link to the web page application will result in you ending up in the landing page, which looks like this:
+
+![image](https://github.com/JohnGalinato808/fitjourney/assets/143590719/e8905953-fad0-47f6-9979-ef109efb3680)
+
+However, to interact with the site in any meaningful way, you first need to create an account and log-in. 
+
+### Sign-Up
+
+Register for an account using your email, username, and a password of your choice.
+
+![image](https://github.com/JohnGalinato808/fitjourney/assets/143590719/d609f25a-7665-4249-8dbb-044272dcef59)
+
+This will sign you in.
+
+### Workout Log
+
+Once logged in, navigate to the Workout Log tab. 
+
+![image](https://github.com/JohnGalinato808/fitjourney/assets/143590719/064c4d14-1441-467e-a6d7-7ab68649cf61)
+
+Here you'll be able to click the Create Log button, where you'll be able to input details regarding your activities done for the day. This includes details such as a brief description of the workout that you did, such as what you did, where you did it, etc., how much time was spent doing the activity, an image related to your exercise, such as a selfie or picture of where you exercised, and a title summarizing your activity log.
+
+![image](https://github.com/JohnGalinato808/fitjourney/assets/143590719/6f8c2a2a-69e4-4ccc-aacb-806bdd6314d4)
+
+Once done, your logs will appear in the main Workout Log page, where they will be sorted by date and where you can view them easily. You can also filter your logs and locate specific ones by searching for terms in both the title and the description of your activity logs.
+
+![image](https://github.com/JohnGalinato808/fitjourney/assets/143590719/c2d5e26f-f9f2-43a6-a41c-ff8e87975812)
+
+Here, you'll also be able to edit all of your logs easily or delete them if you wish.
+
+![image](https://github.com/JohnGalinato808/fitjourney/assets/143590719/0572750e-e6dd-447c-8ac7-6b687eaba85c)
+
+![image](https://github.com/JohnGalinato808/fitjourney/assets/143590719/862185ce-c90e-4577-aeda-93fc661affe9)
+
+![image](https://github.com/JohnGalinato808/fitjourney/assets/143590719/a05c6afe-b769-4c1f-ab06-fc7c76c2bda9)
+
+### Graphs
+
+Another tab exists where you can view graphs related to your fitness logs. These graphs pull data from the activity logs you've created to show statistics related to how much time you've spent exercising.
+
+![image](https://github.com/JohnGalinato808/fitjourney/assets/143590719/cdc8c371-d319-4799-9cc6-3cabede9c67e)
+
+A weekly graph will show how much time you've spent exercising in each day of the week as a line graph, showing your activity trends throughout the week. A monthly graph will show how much your activity levels have improved or decreased over the months, showing your fitness trends over an extended period of time.
+
+![image](https://github.com/JohnGalinato808/fitjourney/assets/143590719/e3c477c6-e477-4cc4-bee8-21c5c347a079)
+
+![image](https://github.com/JohnGalinato808/fitjourney/assets/143590719/7471ba80-4f8e-4542-8b74-f7d7615e126b)
+
+## Security Notes, Caveats, & Disclaimers
+
+1. Data Privacy and Protection: We prioritize the privacy and security of your data. All information provided by users is encrypted and stored securely. However, while we take all necessary precautions to protect your data, we cannot guarantee absolute security against potential cyber threats. Users are advised to use strong, unique passwords and avoid sharing sensitive information.
+2. Third-Party Integrations: Our application may utilize third-party services or APIs for certain features. While we strive to ensure the reliability and security of these integrations, we cannot be held responsible for any issues arising from the use of third-party services. Users are encouraged to review the privacy policies and terms of service of any integrated services.
+3. User Responsibility: Users are responsible for the accuracy and legality of the content they input into the application. We do not endorse or verify the accuracy of user-generated content. Users should exercise caution when sharing personal information or multimedia content through the application.
+4. Software Limitations: While we aim to provide a seamless user experience, our software may encounter bugs, errors, or technical limitations. We regularly update and maintain our application to address any issues, but users may experience disruptions in service from time to time. We appreciate your patience and understanding as we strive to improve the platform.
+
+## Release License/Copyrights
+
+Users are free to use, modify, and distribute this free software, but any redistribution or modification of the software must include proper attribution to the original authors. The software is provided as is, and we are not responsible for any claim, damages, or other liability due to usage, modification, or distribution of the software. Please contact us using information in the 'Contact Us" wiki page for any other questions regarding liabilities or licensing.
+
+Copyright 2024 UH Manoa ICS 427 Team
