@@ -1,0 +1,9 @@
+# Welcome to the FitJourney wiki page!
+
+![image](https://github.com/JohnGalinato808/fitjourney/assets/143590719/c62820c0-389f-4c82-9131-2858c7e88c32)
+
+## FitJourney is a personal web application that you can use to track your fitness levels! 
+
+Upload logs containing information regarding the type of exercise you've done for the day, including how many hours and minutes you've exercised, an image that's relevant to it, such as a selfie or a picture of the place you exercised at, a brief description of the sort of activity that you've done, and a title summarizing your log. Your logs will be automatically sorted by the date it's been created by, and if you wish to locate logs in the past or edit existing logs, a filter function exists to allow you to search for specific activity logs. 
+
+Once you've created a sizable amount of activity logs, you can look at graphs that will show you statistics regarding the sort of exercise you've been doing. You can see how your fitness levels fluctuate throughout the week, see a general trend of how much exercise you've been doing, and see how much progress you've made throughout the year!
