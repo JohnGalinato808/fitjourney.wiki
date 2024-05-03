@@ -56,6 +56,7 @@ A weekly graph will show how much time you've spent exercising in each day of th
 
 ### User Access Control
 When admin users are logged in, they have the right to access the Admin Panel page from the Nav dropdown on the right hand of the Nav bar.
+
 ![admin_panel_nav_dropdown](https://github.com/JohnGalinato808/fitjourney/assets/31334240/1f8cb4d5-1f4a-4626-b32f-74d4f70e10ee)
 
 ![admin_panel_view](https://github.com/JohnGalinato808/fitjourney/assets/31334240/bb70b245-221f-43b1-b524-b930a0903b03)
