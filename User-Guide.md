@@ -24,6 +24,8 @@ Once logged in, navigate to the Workout Log tab.
 
 ![image](https://github.com/JohnGalinato808/fitjourney/assets/143590719/064c4d14-1441-467e-a6d7-7ab68649cf61)
 
+![workout_log_view](https://github.com/JohnGalinato808/fitjourney/assets/31334240/48164759-8f13-40b7-8b36-839eac2f5ebc)
+
 Here you'll be able to click the Create Log button, where you'll be able to input details regarding your activities done for the day. This includes details such as a brief description of the workout that you did, such as what you did, where you did it, etc., how much time was spent doing the activity, an image related to your exercise, such as a selfie or picture of where you exercised, and a title summarizing your activity log.
 
 ![image](https://github.com/JohnGalinato808/fitjourney/assets/143590719/6f8c2a2a-69e4-4ccc-aacb-806bdd6314d4)
@@ -51,6 +53,16 @@ A weekly graph will show how much time you've spent exercising in each day of th
 ![image](https://github.com/JohnGalinato808/fitjourney/assets/143590719/e3c477c6-e477-4cc4-bee8-21c5c347a079)
 
 ![image](https://github.com/JohnGalinato808/fitjourney/assets/143590719/7471ba80-4f8e-4542-8b74-f7d7615e126b)
+
+### User Access Control
+When admin users are logged in, they have the right to access the Admin Panel page from the Nav dropdown on the right hand of the Nav bar.
+![admin_panel_nav_dropdown](https://github.com/JohnGalinato808/fitjourney/assets/31334240/1f8cb4d5-1f4a-4626-b32f-74d4f70e10ee)
+
+![admin_panel_view](https://github.com/JohnGalinato808/fitjourney/assets/31334240/bb70b245-221f-43b1-b524-b930a0903b03)
+
+Admin Panel page gives access controls within the app to administrators. Here, admin users will be able to view a list of all users in the database with the username, email, and role information for each user. For non-admin users, admins have the right to limit or give access of the app to regular users. Admins can do so by toggling the button for the user they want to change the accessibility of. An alert message displays whenever the active/inactive status is changed for a user. Once a user is limited access to the app, that user will not be able to log in to his/her account, and will be presented an error message on attempt to login.
+
+![user_access_limit](https://github.com/JohnGalinato808/fitjourney/assets/31334240/f8200af3-d30c-42e7-abef-0733058731c0)
 
 ## Security Notes, Caveats, & Disclaimers
 
