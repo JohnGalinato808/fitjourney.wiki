@@ -10,6 +10,6 @@ Upload logs containing information regarding the type of exercise you've done fo
 
 Your logs will be automatically sorted by the date it's been created by, and if you wish to locate logs in the past or edit existing logs, a filter function exists to allow you to search for specific activity logs. 
 
-### Track your fitness levels!
+### Get statistics on your activity over time!
 
 Once you've created a sizable amount of activity logs, you can look at graphs that will show you statistics regarding the sort of exercise you've been doing. You can see how your fitness levels fluctuate throughout the week, see a general trend of how much exercise you've been doing, and see how much progress you've made throughout the year!
