@@ -1,6 +1,6 @@
 # Welcome to the FitJourney wiki page!
 
-![image](https://github.com/JohnGalinato808/fitjourney/assets/105581432/d7d36576-6adc-420d-857e-27080ff46ead)
+![image](https://github.com/JohnGalinato808/fitjourney/assets/105581432/58868f1c-edbc-4967-9007-769ee642cbf9)
 
 ### FitJourney is a personal web application that you can use to track your fitness levels! 
 
