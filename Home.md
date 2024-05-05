@@ -21,3 +21,7 @@ In the event that you may have any questions, comments, or concerns, please cont
 * Loelle Lam
 * Tiffany Ngo
 * Mai Abe
+
+### User Guide
+
+## Prerequisites
