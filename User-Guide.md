@@ -22,9 +22,8 @@ This will sign you in.
 
 Once logged in, navigate to the Workout Log tab. 
 
-![image](https://github.com/JohnGalinato808/fitjourney/assets/143590719/064c4d14-1441-467e-a6d7-7ab68649cf61)
-
-![workout_log_view](https://github.com/JohnGalinato808/fitjourney/assets/31334240/48164759-8f13-40b7-8b36-839eac2f5ebc)
+![image](https://github.com/JohnGalinato808/fitjourney/assets/105581432/2c771acd-87ee-49c5-9376-9b4fb4553466)
+![workout_log_view](https://github.com/JohnGalinato808/fitjourney/assets/105581432/9c02d1d6-68f0-4ed5-93c1-28d616d0c1c3)
 
 Here you'll be able to click the Create Log button, where you'll be able to input details regarding your activities done for the day. This includes details such as a brief description of the workout that you did, such as what you did, where you did it, etc., how much time was spent doing the activity, an image related to your exercise, such as a selfie or picture of where you exercised, and a title summarizing your activity log.
 
@@ -42,11 +41,33 @@ Here, you'll also be able to edit all of your logs easily or delete them if you 
 
 ![image](https://github.com/JohnGalinato808/fitjourney/assets/143590719/a05c6afe-b769-4c1f-ab06-fc7c76c2bda9)
 
+### Goals
+
+Use the navbar to navigate to the goals page.
+
+![image](https://github.com/JohnGalinato808/fitjourney/assets/105581432/2c771acd-87ee-49c5-9376-9b4fb4553466)
+
+![image](https://github.com/JohnGalinato808/fitjourney/assets/105581432/f9b762d0-b74d-4160-810a-a9e9118d8143)
+
+To create a goal, click on the "Create Goal" button. Here, you can input essential details such as the deadline for achieving your goal and a description outlining its purpose and milestones. 
+
+![image](https://github.com/JohnGalinato808/fitjourney/assets/105581432/68b6dd9f-555f-4c17-9b97-f91f75126500)
+
+Once you finish creating a new goal, you will be redirected to the page where you can view all your goals. Similarly to the Workout Log, you can search for a keyword to find a specific goal.
+
+![image](https://github.com/JohnGalinato808/fitjourney/assets/105581432/14b444a1-bd1b-441f-a99e-c065f6b9562a)
+
+On this page, you can mark goals as complete or incomplete. You can also make changes to your goal descriptions and save the edits. If a goal is no longer relevant, it can also be deleted.
+
+![image](https://github.com/JohnGalinato808/fitjourney/assets/105581432/2177d513-2e7a-4a91-a314-17a0769b2564)
+
+![image](https://github.com/JohnGalinato808/fitjourney/assets/105581432/d71fdc38-39ad-43bd-abba-816388fa59d2)
+
 ### Graphs
 
 Another tab exists where you can view graphs related to your fitness logs. These graphs pull data from the activity logs you've created to show statistics related to how much time you've spent exercising.
 
-![image](https://github.com/JohnGalinato808/fitjourney/assets/143590719/cdc8c371-d319-4799-9cc6-3cabede9c67e)
+![image](https://github.com/JohnGalinato808/fitjourney/assets/105581432/2c771acd-87ee-49c5-9376-9b4fb4553466)
 
 A weekly graph will show how much time you've spent exercising in each day of the week as a line graph, showing your activity trends throughout the week. A monthly graph will show how much your activity levels have improved or decreased over the months, showing your fitness trends over an extended period of time.
 
@@ -59,7 +80,7 @@ When admin users are logged in, they have the right to access the Admin Panel pa
 
 ![admin_panel_nav_dropdown](https://github.com/JohnGalinato808/fitjourney/assets/31334240/1f8cb4d5-1f4a-4626-b32f-74d4f70e10ee)
 
-![admin_panel_view](https://github.com/JohnGalinato808/fitjourney/assets/31334240/bb70b245-221f-43b1-b524-b930a0903b03)
+![admin_panel_view](https://github.com/JohnGalinato808/fitjourney/assets/105581432/162a6e26-d37f-4cda-b6b9-38072dc88fdd)
 
 Admin Panel page gives access controls within the app to administrators. Here, admin users will be able to view a list of all users in the database with the username, email, and role information for each user. For non-admin users, admins have the right to limit or give access of the app to regular users. Admins can do so by toggling the button for the user they want to change the accessibility of. An alert message displays whenever the active/inactive status is changed for a user. Once a user is limited access to the app, that user will not be able to log in to his/her account, and will be presented an error message on attempt to login.
 
