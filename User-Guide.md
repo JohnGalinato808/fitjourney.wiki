@@ -22,7 +22,7 @@ This will sign you in.
 
 Once logged in, navigate to the Workout Log tab. 
 
-![image](https://github.com/JohnGalinato808/fitjourney/assets/105581432/2c771acd-87ee-49c5-9376-9b4fb4553466)
+![image](https://github.com/JohnGalinato808/fitjourney/assets/105581432/4267e311-7248-4105-8e96-e782a14fbcec)
 ![workout_log_view](https://github.com/JohnGalinato808/fitjourney/assets/105581432/9c02d1d6-68f0-4ed5-93c1-28d616d0c1c3)
 
 Here you'll be able to click the Create Log button, where you'll be able to input details regarding your activities done for the day. This includes details such as a brief description of the workout that you did, such as what you did, where you did it, etc., how much time was spent doing the activity, an image related to your exercise, such as a selfie or picture of where you exercised, and a title summarizing your activity log.
@@ -45,7 +45,7 @@ Here, you'll also be able to edit all of your logs easily or delete them if you 
 
 Use the navbar to navigate to the goals page.
 
-![image](https://github.com/JohnGalinato808/fitjourney/assets/105581432/2c771acd-87ee-49c5-9376-9b4fb4553466)
+![image](https://github.com/JohnGalinato808/fitjourney/assets/105581432/4267e311-7248-4105-8e96-e782a14fbcec)
 
 ![image](https://github.com/JohnGalinato808/fitjourney/assets/105581432/f9b762d0-b74d-4160-810a-a9e9118d8143)
 
@@ -59,15 +59,15 @@ Once you finish creating a new goal, you will be redirected to the page where yo
 
 On this page, you can mark goals as complete or incomplete. You can also make changes to your goal descriptions and save the edits. If a goal is no longer relevant, it can also be deleted.
 
-![image](https://github.com/JohnGalinato808/fitjourney/assets/105581432/2177d513-2e7a-4a91-a314-17a0769b2564)
-
-![image](https://github.com/JohnGalinato808/fitjourney/assets/105581432/d71fdc38-39ad-43bd-abba-816388fa59d2)
+![image](https://github.com/JohnGalinato808/fitjourney/assets/105581432/76eab440-1ce9-40a5-aed4-9ee209825440)
+![image](https://github.com/JohnGalinato808/fitjourney/assets/105581432/287cdfd2-7e8a-4e07-933b-4f2778503715)
+![image](https://github.com/JohnGalinato808/fitjourney/assets/105581432/c033fbe1-0ed9-499d-89ec-e6510d197311)
 
 ### Graphs
 
 Another tab exists where you can view graphs related to your fitness logs. These graphs pull data from the activity logs you've created to show statistics related to how much time you've spent exercising.
 
-![image](https://github.com/JohnGalinato808/fitjourney/assets/105581432/2c771acd-87ee-49c5-9376-9b4fb4553466)
+![image](https://github.com/JohnGalinato808/fitjourney/assets/105581432/4267e311-7248-4105-8e96-e782a14fbcec)
 
 A weekly graph will show how much time you've spent exercising in each day of the week as a line graph, showing your activity trends throughout the week. A monthly graph will show how much your activity levels have improved or decreased over the months, showing your fitness trends over an extended period of time.
 
