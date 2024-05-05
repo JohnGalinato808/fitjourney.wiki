@@ -13,3 +13,11 @@ Your logs will be automatically sorted by the date it's been created by, and if 
 ### Get statistics on your activity over time!
 
 Once you've created a sizable amount of activity logs, you can look at graphs that will show you statistics regarding the sort of exercise you've been doing. You can see how your fitness levels fluctuate throughout the week, see a general trend of how much exercise you've been doing, and see how much progress you've made throughout the year!
+
+### Contact Us!
+
+In the event that you may have any questions, comments, or concerns, please contact any one of us and we shall get back to you promptly.
+* John Galinato
+* Loelle Lam
+* Tiffany Ngo
+* Mai Abe
